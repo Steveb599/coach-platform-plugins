@@ -32,6 +32,10 @@ claude plugin install coach-morning-brief@coach-platform
 
 The first tool call opens the Coach sign-in to connect the MCP server.
 
+## Publish to the Claude directory
+
+`plugins/` in this repo is the source. `scripts/sync-claude-plugins-repo.sh` validates every plugin and pushes the folder to the `Steveb599/coach-platform-plugins` repo. Submit that repo at claude.ai/directory/manage (Submit new → Plugin bundle). The repo must be public before the listing goes live.
+
 ## Validate
 
 ```bash
