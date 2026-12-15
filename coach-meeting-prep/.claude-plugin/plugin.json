@@ -1,7 +1,7 @@
 {
   "name": "coach-meeting-prep",
-  "version": "1.0.0",
-  "description": "One-page brief before a meeting with a trainee, or for all of today's meetings: what changed since the last meeting, form and measurement trends, progress photos, and what to ask and propose. Read-only.",
+  "version": "1.0.1",
+  "description": "One-page brief before a meeting with a trainee, or for all of today's meetings: what changed since the last meeting, form and measurement trends, and what to ask and propose. Read-only.",
   "author": {
     "name": "Coach Platform",
     "email": "support@coach-platform.com",

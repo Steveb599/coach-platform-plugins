@@ -1,6 +1,6 @@
 # Meeting prep
 
-One-page brief before a meeting with a trainee, or for all of today's meetings: what changed since the last meeting, form and measurement trends, progress photos, and what to ask and propose. Read-only.
+One-page brief before a meeting with a trainee, or for all of today's meetings: what changed since the last meeting, form and measurement trends, and what to ask and propose. Read-only.
 
 This plugin is for fitness coaches and dietitians who run their business on [Coach Platform](https://www.coach-platform.com/en). It adds one skill that teaches Claude to carry out this workflow the way the coach works, using the coach's own trainees, plans, menus and messages.
 

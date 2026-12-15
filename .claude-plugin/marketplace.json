@@ -18,7 +18,7 @@
     {
       "name": "coach-meeting-prep",
       "source": "./coach-meeting-prep",
-      "description": "One-page brief before a meeting with a trainee, or for all of today's meetings: what changed since the last meeting, form and measurement trends, progress photos, and what to ask and propose. Read-only."
+      "description": "One-page brief before a meeting with a trainee, or for all of today's meetings: what changed since the last meeting, form and measurement trends, and what to ask and propose. Read-only."
     },
     {
       "name": "coach-morning-brief",

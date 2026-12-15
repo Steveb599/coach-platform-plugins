@@ -1,7 +1,7 @@
 ---
 name: meeting-prep
 description: >-
-  One-page brief before a meeting with a trainee, or for all of today's meetings: what changed since the last meeting, form and measurement trends, progress photos, and what to ask and propose. Read-only. Use for "תכין אותי לפגישה עם", "prepare me for today's meetings", "מה אני צריך לדעת לפני הפגישה", "meeting brief".
+  One-page brief before a meeting with a trainee, or for all of today's meetings: what changed since the last meeting, form and measurement trends, and what to ask and propose. Read-only. Use for "תכין אותי לפגישה עם", "prepare me for today's meetings", "מה אני צריך לדעת לפני הפגישה", "meeting brief".
 ---
 
 # Meeting prep
@@ -23,11 +23,10 @@ Every tool this skill uses is in the default `core` tool set. If one is missing,
 
 ## 2. Build the brief
 
-Start from `get_meeting_brief` (by `meetingId` or `date`): it already includes goal, weight trend, period dates, coach notes, recent workouts, latest check-in, the previous meeting's notes and session packages. If the weight moved more than about 3 kg since the previous weigh-in, flag it as a probable typo and ask about it instead of reporting it as a change. Add only what it does not have, per briefed participant:
+Start from `get_meeting_brief` (by `meetingId` or `date`): it already includes goal, weight trend, coach notes, recent workouts, latest check-in, the previous meeting's notes and session packages. If the weight moved more than about 3 kg since the previous weigh-in, flag it as a probable typo and ask about it instead of reporting it as a change. Add only what it does not have, per briefed participant:
 
 - `get_trainee_form_trends`: how hunger, sleep, energy or scores moved.
 - `list_trainee_measurements`: circumference changes since the previous meeting.
-- `list_trainee_photos`: whether there are new photos since the previous meeting (mention them; do not describe bodies).
 - `get_nutrition_review_context` when the trainee has a menu: the diagnosis status in one line.
 
 For more than 3 meetings, keep the extras to the first 3 and offer the rest.
