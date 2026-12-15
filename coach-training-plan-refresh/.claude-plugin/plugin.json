@@ -17,5 +17,7 @@
     "hebrew"
   ],
   "license": "MIT",
-  "privacyPolicyUrl": "https://www.coach-platform.com/privacy"
+  "privacyPolicyUrl": "https://www.coach-platform.com/privacy",
+  "supportUrl": "https://www.coach-platform.com/contact",
+  "termsOfServiceUrl": "https://www.coach-platform.com/terms"
 }
