@@ -1,0 +1,19 @@
+{
+  "name": "coach-weekly-check-in-replies",
+  "version": "1.0.0",
+  "description": "Draft personal replies to trainees' weekly check-ins (עדכונים שבועיים) in the coach's own voice, using each trainee's progress, nutrition adherence and training, then send only the ones the coach approves.",
+  "author": {
+    "name": "Coach Platform",
+    "email": "support@coach-platform.com",
+    "url": "https://www.coach-platform.com"
+  },
+  "homepage": "https://www.coach-platform.com/en",
+  "keywords": [
+    "fitness",
+    "coaching",
+    "nutrition",
+    "dietitian",
+    "trainees",
+    "hebrew"
+  ]
+}

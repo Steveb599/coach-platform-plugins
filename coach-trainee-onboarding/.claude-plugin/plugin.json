@@ -1,0 +1,19 @@
+{
+  "name": "coach-trainee-onboarding",
+  "version": "1.0.0",
+  "description": "Onboard a new or pending trainee end to end: approve, build the training plan and nutrition menu from saved days and meals, open a coaching period with calorie and macro targets from the registration form, enroll in a customer journey and send app access, with a checklist so no step is missed.",
+  "author": {
+    "name": "Coach Platform",
+    "email": "support@coach-platform.com",
+    "url": "https://www.coach-platform.com"
+  },
+  "homepage": "https://www.coach-platform.com/en",
+  "keywords": [
+    "fitness",
+    "coaching",
+    "nutrition",
+    "dietitian",
+    "trainees",
+    "hebrew"
+  ]
+}

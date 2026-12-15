@@ -1,0 +1,19 @@
+{
+  "name": "coach-training-plan-refresh",
+  "version": "1.0.0",
+  "description": "Review a trainee's training progress (stalled exercises, logged sets and reps, weekly volume per muscle group) and propose concrete progression, exercise swaps or a deload, then apply or schedule the change after approval.",
+  "author": {
+    "name": "Coach Platform",
+    "email": "support@coach-platform.com",
+    "url": "https://www.coach-platform.com"
+  },
+  "homepage": "https://www.coach-platform.com/en",
+  "keywords": [
+    "fitness",
+    "coaching",
+    "nutrition",
+    "dietitian",
+    "trainees",
+    "hebrew"
+  ]
+}

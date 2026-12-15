@@ -1,0 +1,52 @@
+{
+  "name": "coach-platform",
+  "owner": {
+    "name": "Coach Platform",
+    "email": "support@coach-platform.com"
+  },
+  "plugins": [
+    {
+      "name": "coach-at-risk-outreach",
+      "source": "./coach-at-risk-outreach",
+      "description": "Find trainees who are slipping (stopped training, logging food or weighing in), explain why for each, and draft a personal WhatsApp message in the coach's voice, sent only after approval."
+    },
+    {
+      "name": "coach-coaching-rules-setup",
+      "source": "./coach-coaching-rules-setup",
+      "description": "Short interview that captures the coach's own method (when and by how much they change a menu, calorie floors, diet breaks, rules for cut, bulk and recomp) and how they write to trainees, and saves it to Coach so every workflow follows it."
+    },
+    {
+      "name": "coach-meeting-prep",
+      "source": "./coach-meeting-prep",
+      "description": "One-page brief before a meeting with a trainee, or for all of today's meetings: what changed since the last meeting, form and measurement trends, progress photos, and what to ask and propose. Read-only."
+    },
+    {
+      "name": "coach-morning-brief",
+      "source": "./coach-morning-brief",
+      "description": "One prioritized \"what to do today\" list for the coach, built from the business overview, chats waiting for a reply, today's meetings, stalled exercises, check-ins and stalled nutrition. Read-only."
+    },
+    {
+      "name": "coach-nutrition-adjustment",
+      "source": "./coach-nutrition-adjustment",
+      "description": "Diagnose why a trainee is not progressing on their nutrition plan before touching calories (not logging, not following the menu, weigh-in noise, activity drop, truly stalled), then propose a change that follows the coach's own rules and apply it after approval. Also runs a weekly scan of all trainees."
+    },
+    {
+      "name": "coach-trainee-onboarding",
+      "source": "./coach-trainee-onboarding",
+      "description": "Onboard a new or pending trainee end to end: approve, build the training plan and nutrition menu from saved days and meals, open a coaching period with calorie and macro targets from the registration form, enroll in a customer journey and send app access, with a checklist so no step is missed."
+    },
+    {
+      "name": "coach-training-plan-refresh",
+      "source": "./coach-training-plan-refresh",
+      "description": "Review a trainee's training progress (stalled exercises, logged sets and reps, weekly volume per muscle group) and propose concrete progression, exercise swaps or a deload, then apply or schedule the change after approval."
+    },
+    {
+      "name": "coach-weekly-check-in-replies",
+      "source": "./coach-weekly-check-in-replies",
+      "description": "Draft personal replies to trainees' weekly check-ins (עדכונים שבועיים) in the coach's own voice, using each trainee's progress, nutrition adherence and training, then send only the ones the coach approves."
+    }
+  ],
+  "metadata": {
+    "description": "Coaching workflows for Coach Platform coaches, on top of the Coach MCP connection."
+  }
+}

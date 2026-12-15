@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "coach-platform": {
+      "type": "http",
+      "url": "https://api.coach-platform.com/api/public/mcp"
+    }
+  }
+}

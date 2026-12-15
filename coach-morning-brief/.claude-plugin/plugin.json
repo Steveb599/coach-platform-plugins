@@ -1,0 +1,19 @@
+{
+  "name": "coach-morning-brief",
+  "version": "1.0.0",
+  "description": "One prioritized \"what to do today\" list for the coach, built from the business overview, chats waiting for a reply, today's meetings, stalled exercises, check-ins and stalled nutrition. Read-only.",
+  "author": {
+    "name": "Coach Platform",
+    "email": "support@coach-platform.com",
+    "url": "https://www.coach-platform.com"
+  },
+  "homepage": "https://www.coach-platform.com/en",
+  "keywords": [
+    "fitness",
+    "coaching",
+    "nutrition",
+    "dietitian",
+    "trainees",
+    "hebrew"
+  ]
+}

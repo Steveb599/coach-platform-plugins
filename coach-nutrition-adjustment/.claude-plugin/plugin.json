@@ -1,0 +1,19 @@
+{
+  "name": "coach-nutrition-adjustment",
+  "version": "1.0.0",
+  "description": "Diagnose why a trainee is not progressing on their nutrition plan before touching calories (not logging, not following the menu, weigh-in noise, activity drop, truly stalled), then propose a change that follows the coach's own rules and apply it after approval. Also runs a weekly scan of all trainees.",
+  "author": {
+    "name": "Coach Platform",
+    "email": "support@coach-platform.com",
+    "url": "https://www.coach-platform.com"
+  },
+  "homepage": "https://www.coach-platform.com/en",
+  "keywords": [
+    "fitness",
+    "coaching",
+    "nutrition",
+    "dietitian",
+    "trainees",
+    "hebrew"
+  ]
+}

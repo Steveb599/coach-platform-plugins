@@ -1,0 +1,19 @@
+{
+  "name": "coach-coaching-rules-setup",
+  "version": "1.0.0",
+  "description": "Short interview that captures the coach's own method (when and by how much they change a menu, calorie floors, diet breaks, rules for cut, bulk and recomp) and how they write to trainees, and saves it to Coach so every workflow follows it.",
+  "author": {
+    "name": "Coach Platform",
+    "email": "support@coach-platform.com",
+    "url": "https://www.coach-platform.com"
+  },
+  "homepage": "https://www.coach-platform.com/en",
+  "keywords": [
+    "fitness",
+    "coaching",
+    "nutrition",
+    "dietitian",
+    "trainees",
+    "hebrew"
+  ]
+}

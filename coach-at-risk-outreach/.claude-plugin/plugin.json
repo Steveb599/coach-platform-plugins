@@ -1,0 +1,19 @@
+{
+  "name": "coach-at-risk-outreach",
+  "version": "1.0.0",
+  "description": "Find trainees who are slipping (stopped training, logging food or weighing in), explain why for each, and draft a personal WhatsApp message in the coach's voice, sent only after approval.",
+  "author": {
+    "name": "Coach Platform",
+    "email": "support@coach-platform.com",
+    "url": "https://www.coach-platform.com"
+  },
+  "homepage": "https://www.coach-platform.com/en",
+  "keywords": [
+    "fitness",
+    "coaching",
+    "nutrition",
+    "dietitian",
+    "trainees",
+    "hebrew"
+  ]
+}
